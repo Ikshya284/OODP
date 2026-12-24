@@ -2,6 +2,9 @@ package GitPractice;
 
 public class Main {
 
+	public static void main(String[] args) {
+		
+	}
 
 }
 
@@ -13,6 +16,7 @@ class Student{
 
 class Marks{
 	Student s = new Student();
+	
 	public void callMarks() {
 		System.out.println("Marks: "+s.marks);
 	}
